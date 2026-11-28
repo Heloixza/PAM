@@ -358,3 +358,31 @@ const styles = StyleSheet.create({
     marginTop: 10,
   },
 });
+
+
+App.js
+
+import "react-native-gesture-handler";
+import { NavigationContainer } from "@react-navigation/native";
+import { createDrawerNavigator } from "@react-navigation/drawer";
+
+import Home from './fonte/Home.js';
+import CDH from './fonte/CDH.js';
+import MP from './fonte/MP.js';
+
+const Drawer = createDrawerNavigator();
+
+export default function App() {
+  return (
+    <NavigationContainer>
+      <Drawer.Navigator>
+        <Drawer.Screen name="Início" component={Home} />
+        <Drawer.Screen
+          name="Conhecendo as doenças hereditárias"
+          component={CDH}
+        />
+        <Drawer.Screen name="Manual de prevenção" component={MP} />
+      </Drawer.Navigator>
+    </NavigationContainer>
+  );
+}
