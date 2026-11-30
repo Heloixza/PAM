@@ -1,0 +1,394 @@
+home.js
+
+import { View, Text, StyleSheet, ScrollView, ImageBackground } from "react-native";
+
+export default function Home() {
+  return (
+    <ImageBackground
+      source={require("./imagem/h4e2.jpg")}
+      style={styles.fundo}
+      resizeMode="cover"
+    >
+
+      <View style={styles.container}>
+
+        <ScrollView style={styles.container}>
+
+          <Text style={styles.titulo}>Ana Heloisa Gonçalves Mendes</Text>
+
+          <Text style={styles.titulo}>Health4Ever</Text>
+
+          <Text style={styles.subtitulo}>
+            Informação e prevenção de doenças hereditárias
+          </Text>
+
+          <Text style={styles.destaque}>Bem-vindo ao Health4Ever!</Text>
+
+          <Text style={styles.texto}>
+            O Health4Ever é um aplicativo informativo desenvolvido com o objetivo
+            de apresentar conhecimentos sobre doenças hereditárias, explicar como
+            elas são transmitidas geneticamente e conscientizar sobre a
+            importância dos cuidados com a saúde.
+          </Text>
+
+          <Text style={styles.texto}>
+            Por meio deste manual, você poderá conhecer algumas condições
+            hereditárias, compreender suas características e descobrir como o
+            acompanhamento médico pode contribuir para a identificação de riscos e
+            para uma melhor qualidade de vida.
+          </Text>
+
+          <Text style={styles.texto}>
+            Nossa proposta é mostrar que informação também é uma forma de cuidado!
+          </Text>
+
+        </ScrollView>
+
+      </View>
+
+    </ImageBackground>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 25,
+    paddingBottom: 40,
+    backgroundColor: "#F2F8FC",
+  },
+
+  titulo: {
+    fontSize: 30,
+    fontWeight: "bold",
+    color: "#176B87",
+    textAlign: "center",
+    marginBottom: 15,
+  },
+
+  subtitulo: {
+    fontSize: 18,
+    fontWeight: "bold",
+    textAlign: "center",
+    color: "#176B87",
+    marginBottom: 25,
+  },
+
+  destaque: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "#176B87",
+    marginBottom: 12,
+  },
+
+  texto: {
+    fontSize: 16,
+    lineHeight: 25,
+    textAlign: "justify",
+    color: "#333",
+    marginBottom: 15,
+  },
+
+  fundo: {
+    flex: 1,
+    width: "100%",
+  }
+});
+
+
+cdh.js
+
+import { View, Text, StyleSheet, ScrollView, ImageBackground } from "react-native";
+
+export default function CDH() {
+  return (
+
+    <ImageBackground source={require("./imagem/h4e2.jpg")} style={styles.fundo} resizeMode="center" >
+
+
+      <View style={styles.container}>
+
+        <ScrollView style={styles.container}>
+
+          <Text style={styles.titulo}>Conhecendo as doenças hereditárias</Text>
+
+          <Text style={styles.texto}>
+            As doenças hereditárias são condições que podem ser transmitidas de
+            pais para filhos por meio dos genes. Os genes são partes do DNA
+            responsáveis por carregar informações que influenciam diversas
+            características e funções do nosso organismo.
+          </Text>
+
+          <Text style={styles.texto}>
+            Essas condições podem ser transmitidas mesmo quando os pais não
+            apresentam sintomas, dependendo da forma como a alteração genética é
+            herdada.
+          </Text>
+
+          <Text style={styles.subtitulo}>Como acontece a transmissão?</Text>
+
+          <Text style={styles.texto}>
+            A transmissão ocorre por meio do material genético recebido dos pais.
+            Algumas doenças precisam que a criança receba uma alteração genética
+            dos dois responsáveis, enquanto outras podem ser transmitidas quando
+            apenas um deles apresenta determinada alteração.
+          </Text>
+
+          <Text style={styles.subtitulo}>Exemplos de doenças hereditárias:</Text>
+
+          <Text style={styles.item}>• Anemia falciforme</Text>
+
+          <Text style={styles.texto}>
+            Condição genética que altera o formato das hemácias, células
+            responsáveis pelo transporte de oxigênio no sangue.
+          </Text>
+
+          <Text style={styles.item}>• Fibrose cística</Text>
+
+          <Text style={styles.texto}>
+            Doença genética que afeta principalmente os pulmões e o sistema
+            digestivo.
+          </Text>
+
+          <Text style={styles.item}>• Doença de Huntington</Text>
+
+          <Text style={styles.texto}>
+            Condição hereditária que afeta o sistema nervoso e pode provocar
+            alterações nos movimentos, no comportamento e nas funções cognitivas.
+          </Text>
+
+          <Text style={styles.subtitulo}>
+            Hereditária é o mesmo que congênita?
+          </Text>
+
+          <Text style={styles.texto}>
+            Não! Uma doença hereditária é transmitida geneticamente pelos pais. Já
+            uma condição congênita está presente desde o nascimento, mas nem
+            sempre é causada por fatores hereditários.
+          </Text>
+
+        </ScrollView>
+
+      </View>
+
+    </ImageBackground>
+
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 25,
+    paddingBottom: 40,
+    backgroundColor: "#F2F8FC",
+  },
+
+  titulo: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: "#176B87",
+    textAlign: "center",
+    marginBottom: 20,
+  },
+
+  subtitulo: {
+    fontSize: 19,
+    fontWeight: "bold",
+    color: "#176B87",
+    marginTop: 20,
+    marginBottom: 10,
+  },
+
+  item: {
+    fontSize: 17,
+    fontWeight: "bold",
+    color: "#176B87",
+    marginTop: 10,
+    marginBottom: 5,
+  },
+
+  texto: {
+    fontSize: 16,
+    lineHeight: 25,
+    textAlign: "justify",
+    color: "#333",
+    marginBottom: 12,
+  },
+
+  fundo: {
+    flex: 1,
+    width: "100%",
+  }
+});
+
+
+
+MP.js
+
+
+ import { View, Text, StyleSheet, ScrollView } from "react-native";
+
+export default function MP() {
+  return (
+    <View style={styles.container}>
+
+      <ScrollView style={styles.container}>
+
+        <Text style={styles.titulo}>Manual de prevenção</Text>
+
+        <Text style={styles.texto}>
+          Nem todas as doenças hereditárias podem ser evitadas, pois muitas
+          estão relacionadas a alterações genéticas transmitidas entre gerações.
+          Entretanto, existem medidas que ajudam a identificar riscos,
+          acompanhar a saúde e prevenir algumas complicações.
+        </Text>
+
+        <Text style={styles.subtitulo}>1. Conheça seu histórico familiar</Text>
+
+        <Text style={styles.texto}>
+          Conversar com familiares e conhecer casos de doenças na família pode
+          ajudar a identificar possíveis riscos hereditários. Essas informações
+          podem ser importantes durante uma consulta médica.
+        </Text>
+
+        <Text style={styles.subtitulo}>2. Procure orientação médica</Text>
+
+        <Text style={styles.texto}>
+          O acompanhamento profissional permite avaliar o histórico de saúde,
+          identificar possíveis sinais e indicar exames quando necessário.
+        </Text>
+
+        <Text style={styles.subtitulo}>
+          3. Conheça o aconselhamento genético
+        </Text>
+
+        <Text style={styles.texto}>
+          O aconselhamento genético é um atendimento realizado por profissionais
+          especializados, que orientam pessoas e famílias sobre condições
+          hereditárias, possibilidades de transmissão e opções de
+          acompanhamento.
+        </Text>
+
+        <Text style={styles.subtitulo}>4. Realize exames quando indicados</Text>
+
+        <Text style={styles.texto}>
+          Alguns exames podem ajudar a identificar alterações genéticas ou
+          sinais de determinadas doenças. A realização deve acontecer conforme a
+          orientação de profissionais de saúde.
+        </Text>
+
+        <Text style={styles.subtitulo}>5. Mantenha hábitos saudáveis</Text>
+
+        <Text style={styles.texto}>
+          Uma alimentação equilibrada, a prática de atividades físicas
+          adequadas, o sono de qualidade e outros cuidados com a saúde ajudam no
+          bem-estar e podem reduzir riscos de algumas complicações.
+        </Text>
+
+        <Text style={styles.subtitulo}>Uma informação importante:</Text>
+
+        <Text style={styles.texto}>
+          Ter histórico familiar de uma doença não significa necessariamente que
+          uma pessoa desenvolverá essa condição. Cada caso precisa ser avaliado
+          individualmente por profissionais de saúde.
+        </Text>
+
+        <Text style={styles.destaque}>
+          Informação é prevenção. Conhecer é cuidar!
+        </Text>
+
+        <Text style={styles.texto}>
+          O conhecimento sobre doenças hereditárias é importante para que as
+          pessoas possam compreender melhor sua saúde, reconhecer possíveis
+          riscos e buscar orientação adequada.
+        </Text>
+
+        <Text style={styles.rodape}>
+          Health4Ever — Cuidar hoje também é pensar no amanhã.
+        </Text>
+
+      </ScrollView>
+      
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 25,
+    paddingBottom: 40,
+    backgroundColor: "#F2F8FC",
+  },
+
+  titulo: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: "#176B87",
+    textAlign: "center",
+    marginBottom: 20,
+  },
+
+  subtitulo: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "#176B87",
+    marginTop: 15,
+    marginBottom: 8,
+  },
+
+  texto: {
+    fontSize: 16,
+    lineHeight: 25,
+    textAlign: "justify",
+    color: "#333",
+    marginBottom: 12,
+  },
+
+  destaque: {
+    fontSize: 19,
+    fontWeight: "bold",
+    color: "#176B87",
+    textAlign: "center",
+    marginTop: 20,
+    marginBottom: 15,
+  },
+
+  rodape: {
+    fontSize: 15,
+    fontWeight: "bold",
+    color: "#176B87",
+    textAlign: "center",
+    marginTop: 10,
+  },
+});
+
+
+app.js
+
+
+import "react-native-gesture-handler";
+import { NavigationContainer } from "@react-navigation/native";
+import { createDrawerNavigator } from "@react-navigation/drawer";
+
+import Home from './fonte/Home.js';
+import CDH from './fonte/CDH.js';
+import MP from './fonte/MP.js';
+
+const Drawer = createDrawerNavigator();
+
+export default function App() {
+  return (
+    <NavigationContainer>
+      <Drawer.Navigator>
+        <Drawer.Screen name="Início" component={Home} />
+        <Drawer.Screen
+          name="Conhecendo as doenças hereditárias"
+          component={CDH}
+        />
+        <Drawer.Screen name="Manual de prevenção" component={MP} />
+      </Drawer.Navigator>
+    </NavigationContainer>
+  );
+}
