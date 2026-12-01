@@ -1,18 +1,30 @@
-Home.Js
+Home.js
 
-  import { View, Text, StyleSheet, ScrollView, ImageBackground } from "react-native";
+import { View, Text, StyleSheet, ScrollView } from "react-native";
+import { Image } from "expo-image";
 
 export default function Home() {
   return (
-    <ImageBackground source={require("./imagem/h4e2.jpeg")} style={styles.fundo} resizeMode="center" >
-
     <View style={styles.container}>
-
       <ScrollView style={styles.container}>
-
-        <Text style={styles.titulo}>Ana Heloisa Gonçalves Mendes</Text>
+        <Image
+          source={require("./imagem/h4e.jpeg")}
+          style={{
+            width: 300,
+            height: 200,
+            alignSelf: "center",
+          }}
+          contentFit="cover"
+          transition={300}
+        />
 
         <Text style={styles.titulo}>Health4Ever</Text>
+        <Text style={styles.titulo}>Ana Heloisa Gonçalves Mendes</Text>
+
+        <Text style={styles.observacao}>
+          Esse projeto foi desenvolvido em uma visita a ORACLE nos dias 17 e 18
+          de setembro de 2026.
+        </Text>
 
         <Text style={styles.subtitulo}>
           Informação e prevenção de doenças hereditárias
@@ -37,12 +49,8 @@ export default function Home() {
         <Text style={styles.texto}>
           Nossa proposta é mostrar que informação também é uma forma de cuidado!
         </Text>
-
       </ScrollView>
-
     </View>
-
-    </ImageBackground>
   );
 }
 
@@ -60,6 +68,14 @@ const styles = StyleSheet.create({
     color: "#176B87",
     textAlign: "center",
     marginBottom: 15,
+  },
+
+  observacao: {
+    fontSize: 18,
+    fontWeight: "bold",
+    textAlign: "center",
+    color: "#8a8a8a",
+    marginBottom: 25,
   },
 
   subtitulo: {
@@ -88,24 +104,31 @@ const styles = StyleSheet.create({
   fundo: {
     flex: 1,
     width: "100%",
-  }
+  },
 });
-
 
 
 CDH.js
 
-import { View, Text, StyleSheet, ScrollView, imageBackground } from "react-native";
+import { View, Text, StyleSheet, ScrollView, } from "react-native";
+import { Image } from 'expo-image';
 
 export default function CDH() {
   return (
-
-   
-
     <View style={styles.container}>
+      <ScrollView style={styles.container}> 
         
-      <ScrollView style={styles.container}>
-
+         <Image
+          source={require("./imagem/h4e.jpeg")}
+          style={{
+            width: 300,
+            height: 200,
+            alignSelf: "center",
+          }}
+          contentFit="cover"
+          transition={300}
+        />
+        
         <Text style={styles.titulo}>Conhecendo as doenças hereditárias</Text>
 
         <Text style={styles.texto}>
@@ -162,13 +185,8 @@ export default function CDH() {
           uma condição congênita está presente desde o nascimento, mas nem
           sempre é causada por fatores hereditários.
         </Text>
-
       </ScrollView>
-
     </View>
-
-
-
   );
 }
 
@@ -215,20 +233,30 @@ const styles = StyleSheet.create({
   fundo: {
     flex: 1,
     width: "100%",
-  }
+  },
 });
-
 
 
 MP.js
 
-  import { View, Text, StyleSheet, ScrollView } from "react-native";
+import { View, Text, StyleSheet, ScrollView } from "react-native";
+import { Image } from "expo-image";
 
 export default function MP() {
   return (
     <View style={styles.container}>
-
       <ScrollView style={styles.container}>
+
+    <Image
+          source={require("./imagem/h4e.jpeg")}
+          style={{
+            width: 300,
+            height: 200,
+            alignSelf: "center",
+          }}
+          contentFit="cover"
+          transition={300}
+        />
 
         <Text style={styles.titulo}>Manual de prevenção</Text>
 
@@ -300,11 +328,9 @@ export default function MP() {
         </Text>
 
         <Text style={styles.rodape}>
-          Health4Ever — Cuidar hoje também é pensar no amanhã.
+          Health4Ever — Your Health. Your Data. Your Future.
         </Text>
-
       </ScrollView>
-      
     </View>
   );
 }
@@ -386,3 +412,19 @@ export default function App() {
     </NavigationContainer>
   );
 }
+
+
+
+bibliotecas utilizadas:
+
+npx create-expo-app@latest navDraw --template blank
+cd navDraw
+npx expo install @react-navigation/native
+npx expo install react-native-screens react-native-safe-area-context
+npx expo install @react-navigation/native-stack
+npx expo install @react-navigation/drawer
+npx expo install react-native-gesture-handler
+npx expo install react-native-reanimated
+npx expo install react-native-worklets
+npx expo install react-dom react-native-web
+npx expo install expo-image
